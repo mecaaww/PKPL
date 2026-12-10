@@ -1,0 +1,53 @@
+{
+    "superadmin": {
+        "username": "Superadmin Uji Modul 5",
+        "email": "superadmin.modul5@example.com",
+        "password": "UjiLokalModul5!2026"
+    },
+    "sandiSalah": "BukanSandiUji2026!",
+    "targetAwal": 10000000,
+    "targetBaru": 15000000,
+    "pengumumanAwal": "Pengumuman awal untuk lingkungan uji Modul 5.",
+    "pengumumanBaru": "Mohon periksa persediaan obat sebelum pergantian sif dan catat hasil pemeriksaan pada buku stok apotek.",
+    "produk": {
+        "nama": "Produk Uji Modul 5",
+        "kategori": "Obat Bebas",
+        "harga": 100000,
+        "stok": 30
+    },
+    "registrasi": {
+        "admin": {
+            "nama": "Admin Baru Modul 5",
+            "email": "admin.baru.modul5@example.com"
+        },
+        "pelanggan": {
+            "nama": "Pelanggan Baru Modul 5",
+            "email": "pelanggan.baru.modul5@example.com"
+        },
+        "sandi": "SandiBaru2026!",
+        "sandiPendek": "Abc1234",
+        "emailPendek": "pendek.modul5@example.com"
+    },
+    "reset": {
+        "sandiBaru": "SandiBaru2026!!",
+        "emailAsing": "asing.modul5@example.com"
+    },
+    "pemesan": {
+        "username": "Pelanggan Pemesan Modul 5",
+        "email": "pelanggan.pemesan.modul5@example.com",
+        "password": "SandiPemesan2026!"
+    },
+    "pesanan": {
+        "idMenunggu": 1,
+        "invoice": "INV-M5-0001",
+        "statusAwal": "menunggu pembayaran",
+        "statusBaru": "dikemas"
+    },
+    "dashboard": {
+        "kategori": "UJI",
+        "pesananKategori": "1",
+        "pendapatanKategori": "Rp100",
+        "pesananSemua": "3",
+        "pendapatanSemua": "Rp300"
+    }
+}
