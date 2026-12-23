@@ -20,6 +20,9 @@ return Application::configure(basePath: dirname(__DIR__))
             'konten',
         ]);
         $middleware->encryptCookies(['token']);
+        $middleware->web(prepend: [
+            \App\Http\Middleware\BerandaTanpaCookie::class,
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         //

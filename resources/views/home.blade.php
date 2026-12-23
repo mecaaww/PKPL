@@ -6,7 +6,7 @@
     <div class="relative w-full h-full rounded-xl overflow-hidden shadow-md group">
 
       <div id="hero" class="relative aspect-[1430/477] overflow-hidden rounded-xl">
-          <img id="heroImg" src="./assets/images/banner_1.png"
+          <img id="heroImg" src="{{ asset('assets/images/banner_1.webp') }}" width="1430" height="477" alt="Banner Apotek Alfina Rizqy" fetchpriority="high"
               class="absolute inset-0 w-full h-full object-cover transition-all duration-500">
       </div>
 
@@ -15,7 +15,7 @@
               bg-black/40 text-white rounded-full
               w-10 h-10 grid place-items-center
               opacity-0 group-hover:opacity-100 transition">
-        <iconify-icon icon="mdi:chevron-left" class="text-3xl"></iconify-icon>
+        <x-ikon name="chevron-left" class="text-3xl" />
       </button>
 
       <button id="nextBtn"
@@ -23,7 +23,7 @@
               bg-black/40 text-white rounded-full
               w-10 h-10 grid place-items-center
               opacity-0 group-hover:opacity-100 transition">
-        <iconify-icon icon="mdi:chevron-right" class="text-3xl"></iconify-icon>
+        <x-ikon name="chevron-right" class="text-3xl" />
       </button>
 
     </div>
@@ -44,7 +44,7 @@
               bg-black/50 text-white rounded-full
               w-8 h-8 md:w-10 md:h-10 grid place-items-center
               shadow z-10 hover:bg-black/70 transition">
-        <iconify-icon icon="mdi:chevron-left" class="text-2xl md:text-3xl"></iconify-icon>
+        <x-ikon name="chevron-left" class="text-2xl md:text-3xl" />
       </button>
         <div id="diskonSlider"
             class="overflow-x-auto scroll-smooth no-scrollbar pb-4">
@@ -97,7 +97,7 @@
                     bg-black/50 text-white rounded-full
                     w-8 h-8 md:w-10 md:h-10 grid place-items-center
                     shadow z-10 hover:bg-black/70 transition">
-            <iconify-icon icon="mdi:chevron-right" class="text-2xl md:text-3xl"></iconify-icon>
+            <x-ikon name="chevron-right" class="text-2xl md:text-3xl" />
         </button>
     </div>
   </section>
@@ -113,7 +113,7 @@
         <button type="button" id="filterButton"
           class="px-4 py-2 rounded-lg border border-red-300 bg-white shadow-sm
                 hover:bg-red-50 flex items-center gap-2 text-sm text-[var(--primary)]">
-          <iconify-icon icon="mdi:filter-outline"></iconify-icon>
+          <x-ikon name="filter-outline" />
           <span>Filter</span>
         </button>
 
@@ -268,7 +268,7 @@
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
         <div class="bg-white shadow-md border border-[var(--primary)]/20 rounded-xl p-5 space-y-4">
           <div class="flex items-start gap-4">
-            <iconify-icon icon="mdi:headset" class="text-5xl text-[var(--primary)]"></iconify-icon>
+            <x-ikon name="headset" class="text-5xl text-[var(--primary)]" />
             <div>
               <p class="font-semibold text-[var(--primary-dark)] text-lg uppercase tracking-wide">Admin Alfina Rizqy</p>
               <p class="text-[var(--primary)] font-bold text-xl mt-1">0851 7238 2846</p>
@@ -278,14 +278,21 @@
           </div>
           <div class="w-full h-px bg-gray-200"></div>
           <div class="space-y-3 text-sm">
-            <p class="flex items-center gap-3"><iconify-icon icon="mdi:map-marker" class="text-xl text-[var(--primary)]"></iconify-icon> Dusun Baton, Desa Patereman, Modung, Bangkalan</p>
-            <p class="flex items-center gap-3"><iconify-icon icon="mdi:check-decagram" class="text-xl text-[var(--primary)]"></iconify-icon> 100% Produk Asli & Bergaransi</p>
+            <p class="flex items-center gap-3"><x-ikon name="map-marker" class="text-xl text-[var(--primary)]" /> Dusun Baton, Desa Patereman, Modung, Bangkalan</p>
+            <p class="flex items-center gap-3"><x-ikon name="check-decagram" class="text-xl text-[var(--primary)]" /> 100% Produk Asli & Bergaransi</p>
           </div>
         </div>
         <div class="w-full h-80 rounded-lg overflow-hidden border border-[var(--primary)]/30 shadow-md">
-          <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.4202756416253!2d113.0239261!3d-7.2097465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd78b2132044b13%3A0x5e9da11481bdf570!2sAPOTEK%20ALFINA%20RIZQY!5e1!3m2!1sen!2sid!4v1765300678656!5m2!1sen!2sid" loading="lazy"></iframe>
+          {{-- Peta baru dimuat setelah diklik supaya beranda tidak memanggil Google Maps di awal. --}}
+          <div id="petaLokasi" data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.4202756416253!2d113.0239261!3d-7.2097465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd78b2132044b13%3A0x5e9da11481bdf570!2sAPOTEK%20ALFINA%20RIZQY!5e1!3m2!1sen!2sid!4v1765300678656!5m2!1sen!2sid" class="w-full h-full bg-[var(--soft-bg)] flex flex-col items-center justify-center gap-3 p-6 text-center">
+            <x-ikon name="map-search-outline" class="text-5xl text-[var(--primary)]" />
+            <p class="text-sm text-gray-600">Dusun Baton, Desa Patereman, Modung, Bangkalan</p>
+            <button type="button" id="tampilkanPeta" class="px-4 py-2 rounded-lg bg-[var(--primary)] text-white text-sm hover:bg-[var(--primary-dark)]">Tampilkan peta</button>
+            <a href="https://www.google.com/maps/search/?api=1&query=Apotek+Alfina+Rizqy" target="_blank" rel="noopener" class="text-xs text-gray-500 underline">Buka di Google Maps</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
+  @include('partials.skrip_beranda')
 @endsection
